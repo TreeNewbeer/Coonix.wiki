@@ -107,7 +107,7 @@ make menuconfig
   - U-Boot Version -> Custom Git repository
   - URL of custom repository -> https://gitee.com/OpenNuvoton/NUC970_U-Boot_v2016.11.git
   - Custom repository version -> master
-  - Board defconfig -> nuc980_eth2uart
+  - Board defconfig -> nuc980_iot
   - Install U-Boot SPL binary image
 
 然后**保存**设置开始编译
