@@ -42,7 +42,7 @@ make -j12 linux-rebuild
 
 然后在 output/images 里面会发现 uImage.nuc980-coonix 文件。
 
-## issue
+## Troubleshooting
 上述操作之后发现内核启动停在这里了
 
 ```
