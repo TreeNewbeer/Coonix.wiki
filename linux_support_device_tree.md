@@ -5,7 +5,7 @@
 ## 准备工作
 先建立一份自己的dts文件
 ```
-cd output/linux-master/arch/arm/boot/dts/
+cd output/build/linux-master/arch/arm/boot/dts/
 cp nuc980-eth2uart.dts nuc980-coonix.dts
 ```
 然后编辑 nuc980-coonix.dts 文件，把所有uart的status改为disabled。emac1也disabled。
