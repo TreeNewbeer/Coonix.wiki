@@ -87,10 +87,10 @@ duty_cycle  enable      period      polarity    uevent
 ```
 
 根据文件名称可以知道：
-    * duty_cycle: 用于设置PWM占空比，单位为ns，分辨率为us。
-    * enable:     用于使能/禁用PWM输出，写入1时使能PWM，写入0时禁用PWM。
-    * period:     用于设置PWM周期，单位为ns，分辨率为us。
-    * polarity:   用于设置PWM极性，写入normal时正常极性输出，写入inversed反相输出（NUC980不支持此功能）。
+* duty_cycle: 用于设置PWM占空比，单位为ns，分辨率为us。
+* enable:     用于使能/禁用PWM输出，写入1时使能PWM，写入0时禁用PWM。
+* period:     用于设置PWM周期，单位为ns，分辨率为us。
+* polarity:   用于设置PWM极性，写入normal时正常极性输出，写入inversed反相输出（NUC980不支持此功能）。
 
 例如让PWM00输出一个频率为 20KHz，占空比为 20%的PWM信号应该进行如下操作：
 
